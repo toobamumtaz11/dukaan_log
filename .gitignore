@@ -1,0 +1,22 @@
+# Node / React Native / Expo
+node_modules/
+.expo/
+dist/
+npm-debug.*
+
+# Python / FastAPI
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Secrets & Local Databases
+.env
+*.db
+*.sqlite3
+
+# OS & Editor
+.DS_Store
+.vscode/
+.env*
